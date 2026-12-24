@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>びわ恋マッチング 第5回｜2027年1月30日（土）草津開催</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color:#333; background:#fdf6f8; line-height:1.7; font-size:16px;
+    padding-bottom:84px;
+  }
+  img { display:block; width:100%; }
+  .wrap { max-width:560px; margin:0 auto; }
+  section { padding:36px 20px; }
+  h2 {
+    font-size:24px; text-align:center; margin-bottom:8px; color:#d6336c;
+    letter-spacing:.02em;
+  }
+  .sub { text-align:center; color:#777; font-size:14px; margin-bottom:22px; }
+  .cta-btn {
+    display:block; background:#06c755; color:#fff; text-align:center;
+    font-weight:bold; font-size:18px; padding:16px 20px; border-radius:999px;
+    text-decoration:none; box-shadow:0 4px 14px rgba(6,199,85,.35);
+  }
+  .cta-note { text-align:center; font-size:12px; color:#888; margin-top:8px; }
+
+  /* ヒーロー */
+  .hero { position:relative; }
+  .hero img { height:420px; object-fit:cover; }
+  .hero-overlay {
+    position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(0,0,0,.18) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,.62) 100%);
+    display:flex; flex-direction:column; justify-content:flex-end;
+    padding:22px 20px 26px; color:#fff;
+  }
+  .hero-badge {
+    align-self:flex-start; background:#ff5c8a; color:#fff; font-size:13px;
+    font-weight:bold; padding:4px 12px; border-radius:999px; margin-bottom:10px;
+  }
+  .hero h1 { font-size:30px; line-height:1.35; margin-bottom:10px; }
+  .hero h1 .small { font-size:17px; font-weight:normal; display:block; margin-bottom:4px; }
+  .hero-meta { font-size:15px; line-height:1.6; margin-bottom:16px; }
+  .hero-meta strong { font-size:17px; }
+  .hero .cta-btn { background:#06c755; }
+
+  /* フック */
+  .hook { background:#fff; }
+  .hook-card {
+    background:linear-gradient(135deg, #fff0f5, #e7f5ff);
+    border:2px solid #ffd6e7; border-radius:18px; padding:22px 18px;
+  }
+  .hook-name {
+    text-align:center; font-size:21px; font-weight:bold; color:#1971c2;
+    margin-bottom:6px;
+  }
+  .hook-lead { text-align:center; font-size:15px; margin-bottom:18px; }
+  .themes { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-bottom:20px; }
+  .themes span {
+    background:#fff; border:1.5px solid #74c0fc; color:#1971c2; font-size:14px;
+    font-weight:bold; padding:6px 14px; border-radius:999px;
+  }
+  .steps { list-style:none; }
+  .steps li {
+    background:#fff; border-radius:12px; padding:12px 14px; margin-bottom:10px;
+    font-size:15px; display:flex; gap:10px; align-items:flex-start;
+  }
+  .steps .num {
+    flex:0 0 auto; background:#ff5c8a; color:#fff; width:24px; height:24px;
+    border-radius:50%; text-align:center; line-height:24px; font-size:14px; font-weight:bold;
+  }
+  .hook-point {
+    margin-top:14px; background:#fff; border-left:4px solid #ff5c8a;
+    padding:10px 14px; font-size:14px; border-radius:0 10px 10px 0;
+  }
+
+  /* 開催情報・料金 */
+  .info-table { width:100%; border-collapse:collapse; background:#fff; border-radius:14px; overflow:hidden; margin-bottom:22px; }
+  .info-table th, .info-table td { padding:12px 14px; font-size:15px; text-align:left; border-bottom:1px solid #f1e4e9; }
+  .info-table th { background:#fff0f5; color:#d6336c; width:32%; white-space:nowrap; }
+  .info-table tr:last-child th, .info-table tr:last-child td { border-bottom:none; }
+  .flow { display:flex; justify-content:space-between; gap:6px; margin-bottom:22px; }
+  .flow div {
+    flex:1; background:#fff; border-radius:10px; padding:10px 4px; text-align:center;
+    font-size:12px; line-height:1.5;
+  }
+  .flow b { display:block; color:#d6336c; font-size:13px; }
+  .price-cards { display:flex; gap:12px; }
+  .price-card {
+    flex:1; background:#fff; border-radius:16px; padding:18px 14px; text-align:center;
+    border:2px solid #e7f5ff;
+  }
+  .price-card.women { border-color:#ffd6e7; }
+  .price-card .who { font-weight:bold; font-size:16px; margin-bottom:4px; }
+  .price-card .early { font-size:26px; font-weight:bold; color:#d6336c; }
+  .price-card .early small { font-size:13px; }
+  .price-card .normal { font-size:13px; color:#888; }
+  .early-note {
+    text-align:center; margin-top:14px; font-size:14px; font-weight:bold; color:#e8590c;
+  }
+  .honest-note { text-align:center; font-size:13px; color:#777; margin-top:8px; }
+
+  /* ギャラリー */
+  .gallery { background:#fff; }
+  .gallery figure { margin-bottom:16px; }
+  .gallery img { border-radius:14px; }
+  .gallery figcaption { font-size:13px; color:#777; text-align:center; margin-top:6px; }
+
+  /* 二次会 */
+  .nijikai img { border-radius:14px; margin-bottom:16px; }
+  .nijikai-box { background:#fff; border-radius:14px; padding:16px; font-size:15px; }
+  .nijikai-box p + p { margin-top:8px; }
+
+  /* 締め */
+  .closing { text-align:center; }
+  .closing p { font-size:17px; font-weight:bold; margin-bottom:18px; line-height:1.8; }
+
+  /* 固定CTA */
+  .sticky-cta {
+    position:fixed; left:0; right:0; bottom:0; background:rgba(255,255,255,.95);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    box-shadow:0 -2px 12px rgba(0,0,0,.12); z-index:10;
+  }
+  .sticky-cta .cta-btn { max-width:528px; margin:0 auto; padding:13px 20px; }
+  footer { text-align:center; font-size:12px; color:#aaa; padding:10px 20px 24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. ヒーロー -->
+  <header class="hero">
+    <img src="08_tenkushi-table_mosaic.jpg" alt="前回のびわ恋の様子">
+    <div class="hero-overlay">
+      <span class="hero-badge">第5回・参加者募集中</span>
+      <h1><span class="small">滋賀・草津の街コン</span>びわ恋マッチング</h1>
+      <p class="hero-meta">
+        <strong>2027年1月30日（土）</strong> 14:00〜16:00（受付13:15）<br>
+        草津市立市民交流プラザ（フェリエ南草津）／20〜39歳・男女各30名
+      </p>
+      <a class="cta-btn" href="https://line.me/R/ti/p/%40252qaufh">LINEで申し込む</a>
+    </div>
+  </header>
+
+  <!-- 2. 新しいフック -->
+  <section class="hook">
+    <h2>今回の目玉</h2>
+    <p class="sub">初対面で何を話せばいいか、もう悩まなくて大丈夫です</p>
+    <div class="hook-card">
+      <p class="hook-name">「好き」が同じ席から、はじまります</p>
+      <p class="hook-lead">申し込みのときに「話したいテーマ」を1つ選ぶだけ。<br>当日は、同じテーマを選んだ人同士の席からスタートします。</p>
+      <div class="themes">
+        <span>✈️ 旅行</span><span>☕ カフェ・グルメ</span><span>🎬 映画・音楽</span>
+        <span>🌿 休日の過ごし方</span><span>🎮 ゲーム・趣味</span>
+      </div>
+      <ol class="steps">
+        <li><span class="num">1</span><span>申込時に、話したいテーマを1つ選ぶ</span></li>
+        <li><span class="num">2</span><span>当日は同じテーマの席へ。最初の話題は「好きなもの」から自然に</span></li>
+        <li><span class="num">3</span><span>席替えでは別のテーマの席も体験。いろんな人と話せます</span></li>
+      </ol>
+      <p class="hook-point">席にはテーマごとの「話のきっかけカード」も用意。話すのが苦手な人でも、カードをめくれば会話が始まります。</p>
+    </div>
+  </section>
+
+  <!-- 3. 開催情報＋料金 -->
+  <section>
+    <h2>開催情報・料金</h2>
+    <p class="sub">当日の流れも、先に分かれば安心です</p>
+    <table class="info-table">
+      <tr><th>日時</th><td>2027年1月30日（土）<br>受付13:15／一次会14:00〜16:00</td></tr>
+      <tr><th>会場</th><td>草津市立市民交流プラザ<br>（フェリエ南草津）</td></tr>
+      <tr><th>対象</th><td>20〜39歳</td></tr>
+      <tr><th>定員</th><td>男性30名・女性30名</td></tr>
+    </table>
+    <div class="flow">
+      <div><b>13:15</b>受付・着席</div>
+      <div><b>14:00</b>スタート・テーマ席で交流</div>
+      <div><b>途中</b>席替え・フリートーク</div>
+      <div><b>16:00</b>連絡先交換・終了</div>
+    </div>
+    <div class="price-cards">
+      <div class="price-card">
+        <p class="who">男性</p>
+        <p class="early"><small>早割</small> ¥6,000</p>
+        <p class="normal">通常 ¥7,000</p>
+      </div>
+      <div class="price-card women">
+        <p class="who">女性</p>
+        <p class="early"><small>早割</small> ¥2,000</p>
+        <p class="normal">通常 ¥2,500</p>
+      </div>
+    </div>
+    <p class="early-note">早割は1月15日まで。早めの申し込みがお得です</p>
+    <p class="honest-note">※一次会は飲食なしの交流イベントです（お水はご用意します）</p>
+  </section>
+
+  <!-- 4. 前回の様子 -->
+  <section class="gallery">
+    <h2>前回（第4回）の様子</h2>
+    <p class="sub">第4回は男女58名からお申し込みがありました。<br>実際の雰囲気は、写真が一番伝わります</p>
+    <figure>
+      <img src="06_tenkushi-table2_mosaic.jpg" alt="第4回の交流の様子">
+      <figcaption>テーブルごとに会話が弾みます（第4回・草津）</figcaption>
+    </figure>
+    <figure>
+      <img src="07_venue-wide_mosaic.jpg" alt="第4回の会場全体の様子">
+      <figcaption>会場いっぱいに人が集まりました（第4回）</figcaption>
+    </figure>
+    <p class="honest-note">※写真は第4回開催時のものです。プライバシー保護のため、顔にモザイクを入れています</p>
+  </section>
+
+  <!-- 5. 二次会 -->
+  <section class="nijikai">
+    <h2>二次会のご案内</h2>
+    <p class="sub">「もっと話したい」が叶う場所</p>
+    <img src="05_bar_mosaic.jpg" alt="二次会の様子">
+    <div class="nijikai-box">
+      <p><strong>同日 16:30〜18:30／BARエイト</strong></p>
+      <p>一次会で話し足りなかった人同士で、そのまま二次会へ。お酒を飲みながら、ゆっくり話せます。</p>
+      <p>参加は自由です（一次会とは別料金）。当日の案内に沿ってお申し込みください。</p>
+    </div>
+  </section>
+
+  <!-- 6. 申込導線 -->
+  <section class="closing">
+    <p>「好き」が同じ人と出会える午後、<br>一緒に過ごしませんか。</p>
+    <a class="cta-btn" href="https://line.me/R/ti/p/%40252qaufh">公式LINEから申し込む</a>
+    <p class="cta-note">友だち追加だけでは申込は完了しません。LINEの案内に沿ってお申し込みください</p>
+  </section>
+
+  <footer>びわ恋マッチング 第5回（デモ版）</footer>
+</div>
+
+<div class="sticky-cta">
+  <a class="cta-btn" href="https://line.me/R/ti/p/%40252qaufh">LINEで申し込む｜早割は1/15まで</a>
+</div>
+
+</body>
+</html>
